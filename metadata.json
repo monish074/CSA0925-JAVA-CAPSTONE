@@ -1,0 +1,6 @@
+{
+  "name": "Dynamic Public Parking Pricing System Based on Real-Time Demand Prediction",
+  "description": "Smart city dynamic parking management with real-time demand prediction, occupancy monitoring, slot booking, dynamic pricing engine, analytics dashboard, and complete Spring Boot & MySQL code repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
